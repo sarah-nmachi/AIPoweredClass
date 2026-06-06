@@ -1,0 +1,27 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - heading "Kanban Board" [level=1] [ref=e3]
+    - generic [ref=e4]: Drag tasks across columns · saved locally in your browser
+  - main [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: To Do
+        - generic [ref=e9]: "1"
+      - button "+ Add task" [ref=e10] [cursor=pointer]
+      - generic [ref=e33]:
+        - generic [ref=e34]: Write unit tests
+        - button "Delete task" [ref=e35] [cursor=pointer]: ✕
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]: In Progress
+        - generic [ref=e18]: "1"
+      - button "+ Add task" [ref=e19] [cursor=pointer]
+      - generic [ref=e36]:
+        - generic [ref=e37]: Build login page
+        - button "Delete task" [ref=e38] [cursor=pointer]: ✕
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e26]: Done
+        - generic [ref=e27]: "0"
+      - button "+ Add task" [ref=e28] [cursor=pointer]
+      - generic [ref=e39]: No tasks yet

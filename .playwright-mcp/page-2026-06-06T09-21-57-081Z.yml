@@ -1,0 +1,19 @@
+- generic [ref=e1]:
+  - heading "Color Palette Generator" [level=1] [ref=e2]
+  - button "Generate" [active] [ref=e3] [cursor=pointer]
+  - generic [ref=e4]:
+    - generic [ref=e15] [cursor=pointer]:
+      - generic: Copied!
+      - generic [ref=e16]: "#0BEA92"
+    - generic [ref=e17] [cursor=pointer]:
+      - generic: Copied!
+      - generic [ref=e18]: "#908459"
+    - generic [ref=e19] [cursor=pointer]:
+      - generic: Copied!
+      - generic [ref=e20]: "#2C8BA4"
+    - generic [ref=e21] [cursor=pointer]:
+      - generic: Copied!
+      - generic [ref=e22]: "#08BA1C"
+    - generic [ref=e23] [cursor=pointer]:
+      - generic: Copied!
+      - generic [ref=e24]: "#C2E543"
